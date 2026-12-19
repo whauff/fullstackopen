@@ -1,0 +1,12 @@
+{
+  "name": "fullstackopen-part1",
+  "private": true,
+  "workspaces": [
+    "courseinfo",
+    "unicafe",
+    "anecdotes"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces"
+  }
+}

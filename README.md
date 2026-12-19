@@ -25,7 +25,7 @@
 
 ## 后续进度
 
-- [ ] Part 1 · React 基础
+- [ ] [Part 1 · React 基础](part1/)（示例已通过构建和交互检查，待自主练习）
 - [ ] Part 2 · 与服务器通信
 - [ ] Part 3 · Node.js 与 Express
 - [ ] Part 4 · 后端测试与用户管理
